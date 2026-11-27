@@ -7,12 +7,12 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/11.6.0/firebas
 import { getFirestore } from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
 
 const firebaseConfig = {
-  apiKey: 'DEIN_FIREBASE_API_KEY',
-  authDomain: 'dein-projekt.firebaseapp.com',
-  projectId: 'dein-projekt-id',
-  storageBucket: 'dein-projekt.firebasestorage.app',
-  messagingSenderId: '123456789012',
-  appId: '1:123456789012:web:abcdef1234567890'
+  apiKey: "AIzaSyDJywZFDgWHWVEYwiZPMyiY1f8ppEta4LQ",
+  authDomain: "camp-gem2.firebaseapp.com",
+  projectId: "camp-gem2",
+  storageBucket: "camp-gem2.firebasestorage.app",
+  messagingSenderId: "884504606201",
+  appId: "1:884504606201:web:e20eda2e7044285f917928"
 };
 
 /**
